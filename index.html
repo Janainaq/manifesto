@@ -1,101 +1,22 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Manifesto — Biblioteca The Last Wish Brasil</title>
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 50% -10%,#1d3560,#07111f 60%);color:#fff;min-height:100vh}
-.wrap{max-width:640px;margin:0 auto;padding:28px 18px 48px}
-.badge{display:inline-block;background:#d4af37;color:#07111f;font-weight:800;font-size:12px;letter-spacing:.12em;padding:6px 12px;border-radius:999px}
-h1{font-size:40px;margin:14px 0 6px;line-height:1.05}h1 span{color:#d4af37}
-.sub{color:#c7d3e8;line-height:1.5}
-.card{background:rgba(18,35,61,.92);border:1px solid rgba(212,175,55,.35);border-radius:18px;padding:20px;margin:16px 0;box-shadow:0 12px 32px rgba(0,0,0,.35)}
-label{font-size:13px;color:#c7d3e8}input{width:100%;padding:14px;border-radius:12px;border:1px solid #33507e;background:#0b1a30;color:#fff;margin:6px 0 14px;font-size:16px}
-button,.btn{display:block;width:100%;text-align:center;background:#d4af37;color:#07111f;font-weight:800;border:0;border-radius:12px;padding:15px;font-size:16px;cursor:pointer;text-decoration:none}
-.btn.ghost{background:transparent;color:#d4af37;border:1px solid #d4af37;margin-top:10px}
-#erro{color:#ff9c9c;min-height:20px}
-#app{display:none}
-.item{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08)}
-.item:last-child{border-bottom:0}.ico{font-size:28px;width:48px;height:48px;display:grid;place-items:center;background:#0b1a30;border-radius:14px;flex:0 0 auto}
-.item h3{margin:0 0 4px;font-size:16px}.item p{margin:0;color:#c7d3e8;font-size:13px;line-height:1.4}
-.item a{margin-left:auto;color:#07111f;background:#d4af37;font-weight:800;text-decoration:none;padding:10px 14px;border-radius:10px;white-space:nowrap}
-audio{width:100%;margin-top:12px}
-.dias{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:12px}
-.dias button{padding:12px 0;background:#0b1a30;color:#c7d3e8;border:1px solid #33507e}
-.dias button.feito{background:#d4af37;color:#07111f;border-color:#d4af37}
-.small{color:#8fa3c4;font-size:12px;line-height:1.5;margin-top:22px}
-:focus-visible{outline:4px solid #fff;outline-offset:3px}button,.btn,.item a{min-height:56px;font-size:18px}.item{gap:18px;padding:18px;background:linear-gradient(135deg,rgba(255,255,255,.08),rgba(212,175,55,.10));border:1px solid rgba(212,175,55,.45);border-radius:18px;margin:14px 0}.ico{width:72px;height:96px;flex:0 0 72px;font-size:40px;background:linear-gradient(160deg,#d4af37,#7a5a12);border-radius:10px 16px 16px 10px;box-shadow:6px 8px 18px rgba(0,0,0,.45)}.item h3{font-size:20px}.item p{font-size:16px;color:#e6edf9}.item a{display:grid;place-items:center;min-width:104px;padding:16px 20px;border-radius:14px}audio{height:64px;border:2px solid #d4af37;border-radius:16px;background:#fff}.card{border-radius:24px}@media(max-width:520px){h1{font-size:36px}.wrap{padding:20px 14px 40px}.item{flex-wrap:wrap}.item a{width:100%;margin-left:0}.dias{grid-template-columns:repeat(4,1fr)}}body{background:#050505;background-image:linear-gradient(rgba(0,0,0,.55),#050505 70%),url(https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1600&q=80&auto=format&fit=crop);background-size:cover;background-attachment:fixed}.wrap{max-width:1120px;padding:36px 22px 64px}h1{font-size:clamp(44px,8vw,84px);text-shadow:0 4px 30px #000}.sub{font-size:19px;color:#fff;max-width:640px}.card{background:linear-gradient(120deg,rgba(0,0,0,.88),rgba(20,20,20,.72)),url(https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1400&q=80&auto=format&fit=crop);background-size:cover;border:0;border-radius:22px;padding:28px;box-shadow:0 24px 60px rgba(0,0,0,.65)}h2{font-size:28px;margin:34px 0 14px}.item{display:inline-flex;flex-direction:column;align-items:stretch;vertical-align:top;width:calc(33.33% - 14px);min-width:220px;margin:0 10px 18px 0;padding:0 0 18px;background:#141414;border:0;border-radius:16px;overflow:hidden;box-shadow:0 16px 36px rgba(0,0,0,.55);transition:transform .2s}.item:hover,.item:focus-within{transform:scale(1.03)}.ico{width:100%;height:280px;flex:none;font-size:64px;border-radius:0;background-size:cover;background-position:center;text-shadow:0 3px 18px #000}.item:nth-child(2) .ico{background-image:linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.45)),url(https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80&auto=format&fit=crop)}.item:nth-child(3) .ico{background-image:linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.45)),url(https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80&auto=format&fit=crop)}.item:nth-child(4) .ico{background-image:linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.45)),url(https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=80&auto=format&fit=crop)}.item:nth-child(5) .ico{background-image:linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.45)),url(https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop)}.item:nth-child(6) .ico{background-image:linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.45)),url(https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800&q=80&auto=format&fit=crop)}.item h3,.item p{padding:0 18px}.item h3{margin-top:16px;font-size:21px}.item a{margin:14px 18px 0;width:auto;background:#e50914;color:#fff}button,.btn{background:#e50914;color:#fff;border-radius:10px}.badge{background:#e50914;color:#fff}audio{height:68px}@media(max-width:720px){.item{width:78vw;min-width:250px}.ico{height:320px}.wrap{padding:24px 16px 48px}}</style>
-</head>
-<body>
-<div class="wrap">
-  <div id="login">
-    <span class="badge">THE LAST WISH BRASIL</span>
-    <h1>Manifesto<br><span>Sua biblioteca</span></h1>
-    <p class="sub">Áudio de 60 minutos, livros e manuais em um só lugar. Entre com os dados que você recebeu após a compra.</p>
-    <div class="card">
-      <label>Usuário</label><input id="u" autocomplete="username" placeholder="Usuário">
-      <label>Senha</label><input id="p" type="password" autocomplete="current-password" placeholder="Senha">
-      <button onclick="entrar()">Entrar na biblioteca</button>
-      <p id="erro"></p>
-    </div>
-  </div>
-
-  <div id="app">
-    <span class="badge">BIBLIOTECA LIBERADA</span>
-    <h1>Bem-vindo(a) ao<br><span>Manifesto</span></h1>
-    <p class="sub">Comece pelo áudio. Depois siga o Método 7 Dias, um dia de cada vez — sem pressa e sem ritual complicado.</p>
-
-    <div class="card">
-      <h2>🎧 Áudio principal</h2>
-      <p class="sub"><strong>Sessão de 60 minutos</strong> — frequências 432 Hz + 528 Hz. Use fones, em um momento tranquilo do seu dia.</p>
-      <audio controls preload="metadata" src="https://github.com/Janainaq/manifesto/releases/download/audio-v1/the-last-wish-60-minutos.mp3"></audio>
-      <a class="btn ghost" href="https://github.com/Janainaq/manifesto/releases/download/audio-v1/the-last-wish-60-minutos.mp3" download>Baixar o áudio (60 min)</a>
-    </div>
-
-    <div class="card">
-      <h2>📚 Livros e manuais</h2>
-      <div class="item"><div class="ico">📖</div><div><h3>Guia Oficial</h3><p>O ponto de partida: como usar o método no dia a dia.</p></div><a href="biblioteca/guia-oficial-brasil.pdf" target="_blank" rel="noopener">Abrir</a></div>
-      <div class="item"><div class="ico">🗓️</div><div><h3>Método 7 Dias</h3><p>Um passo por dia, na ordem certa.</p></div><a href="biblioteca/metodo-7-dias-brasil.pdf" target="_blank" rel="noopener">Abrir</a></div>
-      <div class="item"><div class="ico">🌙</div><div><h3>Plano de Limpeza da Pineal</h3><p>Rotina simples de sono, luz e hábitos para apoiar sua prática.</p></div><a href="biblioteca/plano-limpeza-pineal-brasil.pdf" target="_blank" rel="noopener">Abrir</a></div>
-      <div class="item"><div class="ico">✍️</div><div><h3>Roteiros da Riqueza</h3><p>Frases e roteiros curtos para reler e registrar.</p></div><a href="biblioteca/roteiros-da-riqueza-brasil.pdf" target="_blank" rel="noopener">Abrir</a></div>
-      <div class="item"><div class="ico">✨</div><div><h3>Diário do Milagre</h3><p>Registre sinais, ideias e pequenas vitórias.</p></div><a href="biblioteca/diario-do-milagre-brasil.pdf" target="_blank" rel="noopener">Abrir</a></div>
-    </div>
-
-    <div class="card">
-      <h2>✅ Seus 7 dias</h2>
-      <p class="sub">Toque no dia quando concluir a prática. Fica salvo neste aparelho.</p>
-      <div class="dias" id="dias"></div>
-    </div>
-
-    <p class="small">Este material é de desenvolvimento pessoal e bem-estar. Ele não promete resultados financeiros nem substitui orientação médica, psicológica ou financeira. Seus resultados dependem da sua prática e das suas circunstâncias.</p>
-  </div>
-</div>
-<script>
-function entrar(){
-  if(document.getElementById('u').value.trim()==='manifesto' && document.getElementById('p').value==='1234'){
-    document.getElementById('login').style.display='none';
-    document.getElementById('app').style.display='block';
-    window.scrollTo(0,0);
-  } else {
-    document.getElementById('erro').textContent='Usuário ou senha não conferem. Confira os dados recebidos após a compra.';
-  }
-}
-document.getElementById('p').addEventListener('keydown',function(e){if(e.key==='Enter')entrar()});
-var feitos=JSON.parse(localStorage.getItem('manifesto-dias')||'[]');
-var box=document.getElementById('dias');
-for(var d=1;d<=7;d++){
-  (function(dia){
-    var b=document.createElement('button');b.textContent=dia;
-    if(feitos.indexOf(dia)>-1)b.className='feito';
-    b.onclick=function(){
-      var i=feitos.indexOf(dia);
-      if(i>-1){feitos.splice(i,1);b.className=''}else{feitos.push(dia);b.className='feito'}
-      localStorage.setItem('manifesto-dias',JSON.stringify(feitos));
-    };
-    box.appendChild(b);
-  })(d);
-}
-</script>
-</body>
-</html>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manifesto — The Last Wish Brasil</title>
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#050914;color:#fff}.hero{min-height:72vh;background:linear-gradient(180deg,rgba(5,9,20,.15),#050914 88%),url(capa-divina.webp) center/cover;display:flex;align-items:flex-end;padding:28px 20px}.wrap{max-width:980px;margin:auto;padding:0 18px 50px}.badge{background:#d4af37;color:#111;font-weight:900;padding:7px 12px;border-radius:99px;font-size:12px;letter-spacing:.12em}h1{font-size:clamp(42px,9vw,76px);line-height:.95;margin:16px 0}h1 span{color:#f3d27a}.sub{color:#dbe4f5;font-size:18px;line-height:1.5;max-width:620px}.card{background:rgba(13,22,43,.94);border:1px solid rgba(243,210,122,.35);border-radius:22px;padding:22px;margin:18px 0}input{width:100%;padding:15px;border-radius:13px;border:1px solid #35507e;background:#081226;color:#fff;margin:7px 0 14px;font-size:16px}button,.btn{display:block;width:100%;text-align:center;background:linear-gradient(90deg,#f3d27a,#d4af37);color:#111;font-weight:900;border:0;border-radius:13px;padding:16px;font-size:16px;text-decoration:none;cursor:pointer}#app{display:none}.row{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 14px;scroll-snap-type:x mandatory}.tile{min-width:210px;scroll-snap-align:start;border-radius:18px;padding:20px;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.18)}.tile b{font-size:24px;line-height:1.05}.tile p{color:#e6ecfa;line-height:1.4}.t1{background:linear-gradient(160deg,#3b2a6d,#0b1a30)}.t2{background:linear-gradient(160deg,#7a4a12,#171006)}.t3{background:linear-gradient(160deg,#6d2447,#170812)}.t4{background:linear-gradient(160deg,#14524a,#061713)}.t5{background:linear-gradient(160deg,#274b8f,#07111f)}.t6{background:linear-gradient(160deg,#5a3b8c,#10071f)}audio{width:100%;margin:14px 0}.dias{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}.dias button{background:#0b1a30;color:#dbe4f5;border:1px solid #35507e}.dias button.feito{background:#d4af37;color:#111}.small{color:#93a5c4;font-size:12px;line-height:1.5}#erro{color:#ff9c9c}</style></head>
+<body><div class="hero"><div><span class="badge">✨ THE LAST WISH BRASIL</span><h1>Manifesto<br><span>quase divino.</span></h1><p class="sub">Áudio de 60 minutos, biblioteca visual, categorias para cada intenção e seus 7 dias — em um só lugar, bonito e fácil de usar.</p></div></div>
+<div class="wrap"><div id="login" class="card"><h2>Entrar na biblioteca</h2><label>Usuário</label><input id="u"><label>Senha</label><input id="p" type="password"><button onclick="entrar()">▶ Entrar</button><p id="erro"></p></div>
+<div id="app">
+<div class="card"><h2>▶ Continue ouvindo</h2><p class="sub"><strong>Sessão principal · 60 minutos</strong><br>432 Hz + 528 Hz · use fones, em um momento tranquilo.</p><audio controls preload="metadata" src="biblioteca/the-last-wish-60-minutos.mp3"></audio><a class="btn" href="biblioteca/the-last-wish-60-minutos.mp3" download>Baixar áudio 60 min</a></div>
+<h2>🌌 Para cada intenção</h2><div class="row">
+<a class="tile t2" href="biblioteca/roteiros-da-riqueza-brasil.pdf"><b>💰 Riqueza</b><p>Roteiros curtos para reler e registrar.</p></a>
+<a class="tile t3" href="biblioteca/diario-do-milagre-brasil.pdf"><b>💗 Amor</b><p>Diário para sinais, gratidão e abertura.</p></a>
+<a class="tile t4" href="biblioteca/plano-limpeza-pineal-brasil.pdf"><b>🌿 Bem-estar</b><p>Sono, luz e hábitos simples.</p></a>
+<a class="tile t1" href="biblioteca/plano-limpeza-pineal-brasil.pdf"><b>👁️ Pineal</b><p>Plano de limpeza e clareza.</p></a>
+<a class="tile t5" href="biblioteca/metodo-7-dias-brasil.pdf"><b>🗓️ Método 7 Dias</b><p>Um passo por dia, na ordem certa.</p></a>
+<a class="tile t6" href="biblioteca/guia-oficial-brasil.pdf"><b>📖 Guia Oficial</b><p>Como usar tudo no dia a dia.</p></a></div>
+<h2>📚 Biblioteca visual</h2><div class="row">
+<a class="tile t6" href="biblioteca/guia-oficial-brasil.pdf"><b>Guia Oficial</b><p>O ponto de partida.</p></a>
+<a class="tile t5" href="biblioteca/metodo-7-dias-brasil.pdf"><b>Método 7 Dias</b><p>Sua primeira semana.</p></a>
+<a class="tile t1" href="biblioteca/plano-limpeza-pineal-brasil.pdf"><b>Limpeza da Pineal</b><p>Clareza e rotina.</p></a>
+<a class="tile t2" href="biblioteca/roteiros-da-riqueza-brasil.pdf"><b>Roteiros da Riqueza</b><p>Frases para praticar.</p></a>
+<a class="tile t3" href="biblioteca/diario-do-milagre-brasil.pdf"><b>Diário do Milagre</b><p>Registre cada sinal.</p></a></div>
+<div class="card"><h2>⏱️ Prática guiada · 7 segundos</h2><p class="sub">Segure um desejo claro. Aperte e respire até fechar.</p><button onclick="let b=this,n=7;b.textContent=n;let i=setInterval(()=>{n--;b.textContent=n>0?n:'✨ Pronto. Bom dia.';if(n<=0)clearInterval(i)},1000)">▶ Começar 7 segundos</button></div><div class="card"><h2>✅ Seus 7 dias</h2><p class="sub">Toque no dia concluído. Fica salvo neste aparelho.</p><div class="dias" id="dias"></div></div>
+<p class="small">Material de desenvolvimento pessoal e bem-estar. Não promete resultados financeiros nem substitui orientação médica, psicológica ou financeira.</p></div></div>
+<script>function entrar(){if(u.value.trim()==='manifesto'&&p.value==='1234'){login.style.display='none';app.style.display='block'}else erro.textContent='Usuário ou senha não conferem.'}p.addEventListener('keydown',e=>{if(e.key==='Enter')entrar()});var f=JSON.parse(localStorage.getItem('manifesto-dias')||'[]');for(var d=1;d<=7;d++){(function(dia){var b=document.createElement('button');b.textContent=dia;if(f.includes(dia))b.className='feito';b.onclick=function(){var i=f.indexOf(dia);i>-1?(f.splice(i,1),b.className=''):(f.push(dia),b.className='feito');localStorage.setItem('manifesto-dias',JSON.stringify(f))};dias.appendChild(b)})(d)}</script></body></html>
